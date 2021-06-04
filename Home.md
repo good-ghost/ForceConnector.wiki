@@ -4,7 +4,7 @@ I need help from someone who speaks English well.
 ## SObject Related Features
 * ... to be updated...
 * **Describe Sforce Object**
-  * It will be create the sheet(s) about sObject fields and specifications with translations
+  * It will be creating the sheet(s) about sObject fields and specifications with translations
 
 ## Translation Helper
 * **Download CustomLabel**
@@ -14,7 +14,7 @@ I need help from someone who speaks English well.
 * **Download CustomLabel Translation**
   * Download translations for Custom Labels using Metadata API
   * Before this action, you must download Custom Labels first
-  * Your org have to configure for translation
+  * Your org has to configure for translation
 
 * **Upsert CustomLabel**
   * You can create or update Custom Label(s)
